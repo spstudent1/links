@@ -1,6 +1,10 @@
-https://google.com
-https://bing.com
-https://duckduckgo.com
-https://yahoo.com
-https://search.brave.com
-https://startpage.com
+# Search Engines
+
+| Search Engine | URL |
+| :--- | :--- |
+| Google | [google.com](https://google.com) |
+| Bing | [bing.com](https://bing.com) |
+| DuckDuckGo | [duckduckgo.com](https://duckduckgo.com) |
+| Yahoo | [yahoo.com](https://yahoo.com) |
+| Brave Search | [search.brave.com](https://search.brave.com) |
+| Startpage | [startpage.com](https://startpage.com) |
